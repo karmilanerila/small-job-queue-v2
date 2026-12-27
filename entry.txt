@@ -1,0 +1,12 @@
+Company: it sells tap-to-pay readers to market stalls. The buyer is a stallholder with a queue, not a bank.
+Job: rewrite three payment errors so everyone in that queue hears what happened to the money.
+First work:
+1. "Error 51. Try again."
+2. "Declined. Use another card."
+3. "Timeout. Check connection."
+Score: 58. Lead, before I redo it: on a timeout, has the money left the customer's account or not — and what exactly should the stallholder say out loud to the queue?
+Second work:
+1. "Not charged. Tap the same card again."
+2. "Not charged. That card said no; try another."
+3. "Charged once. Do not tap again — show this screen."
+Score: 88. Lead's last word: "Now the queue knows."
